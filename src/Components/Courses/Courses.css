@@ -1,0 +1,54 @@
+.courses {
+  padding: 80px 8%;
+}
+
+.courses h2 {
+  text-align: center;
+
+  font-size: 34px;
+
+  font-weight: 700;
+
+  color: #111;
+
+  margin-bottom: 50px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 250px);
+  justify-content: center;
+  column-gap: 10px;
+  row-gap: 20px;
+}
+
+.pagination {
+  margin-top: 40px;
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 12px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+
+  border-radius: 50%;
+
+  background: #cfcfcf;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.dot:hover {
+  transform: scale(1.15);
+}
+
+.dot.active {
+  background: #d71920;
+}

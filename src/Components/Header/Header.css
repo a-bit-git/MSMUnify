@@ -1,0 +1,19 @@
+.header {
+  background-color: #fff7f8;
+  height: 75px;                        /*Vertical Height of the Header*/
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.container {
+  width: 100%;
+  padding-left: 180px;                 /*Logo horizontal adjustment*/   
+  padding-right: 40px;
+}
+
+.logo {
+  height: 55px;
+  width: auto;
+  display: block;
+}

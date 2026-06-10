@@ -1,0 +1,85 @@
+.placement {
+  padding: 70px 4%;
+}
+
+/* ========================= */
+/* PINK CONTAINER */
+/* ========================= */
+
+.placement-container {
+  background: #fff7f8;
+
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding: 35px 25px;
+
+  border-radius: 6px;
+}
+
+/* ========================= */
+/* HEADING */
+/* ========================= */
+
+.placement-container h2 {
+  text-align: center;
+
+  font-size: 32px;
+
+  font-weight: 700;
+
+  color: #111;
+
+  margin-bottom: 30px;
+}
+
+/* ========================= */
+/* GRID */
+/* ========================= */
+
+.placement-grid {
+  display: grid;
+
+  grid-template-columns: repeat(6, 150px);
+
+  justify-content: center;
+
+  column-gap: 12px;
+
+  row-gap: 12px;
+}
+
+/* ========================= */
+/* LOGO BOXES */
+/* ========================= */
+
+.company-card {
+  width: 150px;
+
+  height: 55px;
+
+  background: white;
+
+  border-radius: 3px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #888;
+
+  font-size: 13px;
+
+  border: 1px solid #eeeeee;
+
+  transition: all 0.3s ease;
+
+  cursor: pointer;
+}
+
+.company-card:hover {
+  transform: scale(0.96);
+
+  box-shadow: 0 6px 15px rgba(0,0,0,0.10);
+}

@@ -1,0 +1,27 @@
+.colleges {
+  padding: 80px 8%;
+}
+
+.colleges h2 {
+  text-align: center;
+
+  font-size: 34px;
+
+  font-weight: 700;
+
+  color: #111;
+
+  margin-bottom: 50px;
+}
+
+.college-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 260px);
+
+  justify-content: center;
+
+  column-gap: 18px;
+
+  row-gap: 24px;
+}

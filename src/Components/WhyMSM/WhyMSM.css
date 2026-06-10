@@ -1,0 +1,44 @@
+.why-msm {
+  padding: 20px 4% 30px 4%; 
+}
+
+
+.why-msm-container {
+  background: #8b0f14; 
+
+  max-width: 900px;
+  margin: 0 auto;
+
+  padding: 30px 40px; 
+
+  border-radius: 0;
+
+  text-align: center;
+  color: white;
+}
+
+
+.why-msm-container h2 {
+  font-size: 26px; 
+  font-weight: 700;
+
+  margin-bottom: 14px; 
+}
+
+
+.why-msm-container p {
+  font-size: 15px; 
+
+  line-height: 1.4;
+
+  margin-bottom: 6px; 
+  font-weight: 400;
+}
+
+
+.why-msm-container h4 {
+  margin-top: 16px;
+
+  font-size: 17px; 
+  font-weight: 700;
+}

@@ -1,0 +1,107 @@
+.college-card {
+  width: 260px;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  background: white;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+  transition: all 0.3s ease;
+
+  cursor: pointer;
+}
+
+.college-card:hover {
+  transform: scale(0.97);
+
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* ========================= */
+/* IMAGE */
+/* ========================= */
+
+.college-image {
+  height: 180px;
+
+  background: #d9d9d9;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #777;
+  font-size: 18px;
+}
+
+/* ========================= */
+/* RED SECTION */
+/* ========================= */
+
+.college-bottom {
+  background: #d71920;
+
+  padding: 12px;
+}
+
+/* ========================= */
+/* RATING ROW */
+/* ========================= */
+
+.college-rating {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  color: white;
+
+  font-size: 14px;
+
+  margin-bottom: 12px;
+}
+
+.star {
+  color: #ffd700;
+
+  font-size: 16px;
+}
+
+.rating-number {
+  font-weight: 600;
+}
+
+.courses-count {
+  margin-left: auto;
+
+  font-weight: 500;
+}
+
+/* ========================= */
+/* COLLEGE NAME SLAB */
+/* ========================= */
+
+.college-name {
+  background: white;
+
+  border-radius: 10px;
+
+  padding: 14px;
+
+  min-height: 72px;
+
+  display: flex;
+  align-items: center;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  color: #111;
+
+  line-height: 1.4;
+}
